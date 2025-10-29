@@ -26,6 +26,8 @@ org.gradle.java.installations.auto-download=false
 ./gradlew --refresh-dependencies
 ```
 
+## 📊 **PASO 3: Crear "Estado del Proyecto"**
+
 ## 📁Estructura
 ```text
 graph-project-game/
