@@ -10,6 +10,7 @@
 git clone https://github.com/Frankvhs/graph-project-game.git
 cd graph-project-game
 ./gradlew.bat o ./gradlew desktop:run
+```
 
 graph-project-game/
 ├── core/          # Lógica principal
@@ -21,11 +22,13 @@ graph-project-game/
 ###En gradle.properties:
 ```bash
 org.gradle.java.installations.auto-download=false
+```
 
 ##Error: Gradle Build Failed
 ```bash
 ./gradlew clean
 ./gradlew --refresh-dependencies
+```
 
 ### Flujo de inicialización del proyecto
 
