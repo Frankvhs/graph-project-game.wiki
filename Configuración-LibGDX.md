@@ -26,7 +26,7 @@ org.gradle.java.installations.auto-download=false
 ./gradlew --refresh-dependencies
 ```
 
-## 📊 **PASO 3: Crear "Estado del Proyecto"**
+- 📋 [Estado del Proyecto](Estado-del-Proyecto) - Progreso y roadmap
 
 ## 📁Estructura
 ```text
