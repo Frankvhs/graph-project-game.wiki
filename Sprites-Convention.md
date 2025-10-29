@@ -1,5 +1,3 @@
-# Sprites Convention
-
 ## Estructura de Archivos
 
 ### Formato de Nomenclatura
