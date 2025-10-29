@@ -12,6 +12,7 @@ cd graph-project-game
 ./gradlew.bat o ./gradlew desktop:run
 ```
 
+## 📁Estructura
 ```text
 graph-project-game/
 ├── core/          # Lógica principal
