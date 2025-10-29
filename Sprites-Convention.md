@@ -5,7 +5,7 @@
 [entidad]/[estado]_[direccion]_[indice].png
 ```
 
-### Componentes de la Estructura:
+### Componentes de la Estructura
 - **`[entidad]`**: Tipo de personaje o objeto (ej: `player`, `slime`, `ghost`, `npc_01`)
 - **`[estado]`**: Acción que realiza la entidad (ej: `idle`, `walk`, `attack`)
 - **`[direccion]`**: Orientación del sprite (ej: `left`, `right`, `up`, `down`)
@@ -15,16 +15,16 @@
 
 ## Estados de Animación para Personajes
 
-### Estados Principales Definidos:
+### Estados Principales Definidos
 
-#### 🛑 **idle** - Estado de Reposo
+#### **idle** - Estado de Reposo
 - **Descripción**: Personaje quieto sin movimiento
 - **Características**: 
   - Incluye animaciones sutiles (respiración, movimientos AFK)
   - Mantiene la pose natural del personaje
   - Transición suave hacia otros estados
 
-#### 🚶 **walk** - Estado de Movimiento
+#### **walk** - Estado de Movimiento
 - **Descripción**: Personaje en desplazamiento
 - **Características**:
   - Ciclo de animación para caminar/correr
@@ -33,7 +33,7 @@
 
 ---
 
-## 🧭 Sistema de Direcciones
+## Sistema de Direcciones
 
 ### Subestados Direccionales
 Cada estado principal puede combinarse con direcciones específicas:
