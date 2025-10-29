@@ -23,7 +23,6 @@ Nodo Raíz (Nivel 1)
 └── Nodo Ruinas (Nivel 2)
     └── Ciudad Perdida (Nivel 3)
 ```
-
 ### 📈 Escalado por Profundidad
 - **Enemigos**: +2 niveles por nodo de profundidad  
 - **Recompensas**: +50% oro y experiencia
