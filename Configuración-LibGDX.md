@@ -26,6 +26,7 @@ org.gradle.java.installations.auto-download=false
 ./gradlew --refresh-dependencies
 ```
 
+
 - 📋 [Estado del Proyecto](Estado-del-Proyecto) - Progreso y roadmap
 
 ## 📁Estructura
