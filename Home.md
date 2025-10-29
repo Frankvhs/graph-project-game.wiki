@@ -14,7 +14,7 @@
 ## 📚 Documentación
 
 - 🎮 [Idea del Juego](Idea-del-Juego) - Concepto completo y mecánicas
-- 🛠️ [Configuración LibGDX](LibGDX-Setup) - Guía de instalación y desarrollo
+- 🛠️ [Configuración LibGDX](Configuración-LibGDX) - Guía de instalación y desarrollo
 - 📋 [Estado del Proyecto](Estado-del-Proyecto) - Progreso y roadmap
 
 ## 🚀 Comenzar
