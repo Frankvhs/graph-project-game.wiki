@@ -13,9 +13,9 @@
 
 ### Progresión por Árbol
 Nodo Raíz (Nivel 1)
-├── Nodo Bosque (Nivel 2)
-├── Nodo Cuevas (Nivel 2)
-└── Nodo Ruinas (Nivel 2)
+├── -Nodo Bosque (Nivel 2)
+├── -Nodo Cuevas (Nivel 2)
+└── -Nodo Ruinas (Nivel 2)
 
 
 ## 🏹 Sistemas Principales
