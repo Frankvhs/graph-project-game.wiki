@@ -2,6 +2,6 @@
 
 [Idea del Juego](Idea-del-Juego)
 
-[Configuración LibGDX](Configuración-LibGDX)
+[Configuración LibGDX](Configuracion-LibGDX)
 
 [Estado del Proyecto](Estado-del-Proyecto)
