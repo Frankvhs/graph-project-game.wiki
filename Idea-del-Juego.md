@@ -12,7 +12,7 @@
 - **Fase Eventos**: Actualizaciones del mundo
 
 ### Progresión por Árbol
-```text
+```ascii
 Nodo Raíz (Nivel 1)
 ├── Nodo Bosque (Nivel 2)
 ├── Nodo Cuevas (Nivel 2)
