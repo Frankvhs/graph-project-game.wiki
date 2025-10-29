@@ -12,13 +12,17 @@
 - **Fase Eventos**: Actualizaciones del mundo
 
 ### Progresión por Árbol
-```ascii
+```tree
 Nodo Raíz (Nivel 1)
 ├── Nodo Bosque (Nivel 2)
+│   ├── Claridad Antigua (Nivel 3)
+│   └── Templo Olvidado (Nivel 3)
 ├── Nodo Cuevas (Nivel 2)
+│   ├── Abismo Profundo (Nivel 3) [JEFE]
+│   └── Minas Abandonadas (Nivel 3)
 └── Nodo Ruinas (Nivel 2)
+    └── Ciudad Perdida (Nivel 3)
 ```
-
 
 ## 🏹 Sistemas Principales
 
