@@ -21,13 +21,13 @@ graph-project-game/
 └── build.gradle   # Configuración
 ```
 
-##Error: "Unable to download toolchain"
-###En gradle.properties:
+## Error: "Unable to download toolchain"
+### En gradle.properties:
 ```bash
 org.gradle.java.installations.auto-download=false
 ```
 
-##Error: Gradle Build Failed
+## Error: Gradle Build Failed
 ```bash
 ./gradlew clean
 ./gradlew --refresh-dependencies
