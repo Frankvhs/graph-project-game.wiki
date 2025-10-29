@@ -11,11 +11,12 @@
 - **Fase Enemigos**: IA se mueve y ataca inteligentemente
 - **Fase Eventos**: Actualizaciones del mundo
 
-### Progresión por Árbol
+### Progresión por Árbol```text
 Nodo Raíz (Nivel 1)
-├── -Nodo Bosque (Nivel 2)
-├── -Nodo Cuevas (Nivel 2)
-└── -Nodo Ruinas (Nivel 2)
+├── Nodo Bosque (Nivel 2)
+├── Nodo Cuevas (Nivel 2)
+└── Nodo Ruinas (Nivel 2)
+```
 
 
 ## 🏹 Sistemas Principales
