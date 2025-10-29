@@ -12,11 +12,13 @@ cd graph-project-game
 ./gradlew.bat o ./gradlew desktop:run
 ```
 
+```text
 graph-project-game/
 ├── core/          # Lógica principal
 ├── lwjgl3/        # Módulo escritorio  
 ├── assets/        # Recursos
 └── build.gradle   # Configuración
+```
 
 ##Error: "Unable to download toolchain"
 ###En gradle.properties:
