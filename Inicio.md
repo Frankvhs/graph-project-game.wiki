@@ -1,8 +1,28 @@
-# 🏰 Idea - Mazmorra: Juego de Estrategia por Turnos
+# 🏰 Mazmorra - Juego de Estrategia por Turnos
 
-## 📋 Descripción General
+**Bienvenido a la documentación oficial del proyecto Mazmorra**, un juego de estrategia por turnos desarrollado en Java con LibGDX.
 
-**Mazmorra** es un juego de estrategia por turnos donde los jugadores exploran mazmorras generadas proceduralmente, combaten enemigos inteligentes y gestionan recursos en un sistema de progresión basado en árbol de nodos.
+## 🎯 Visión Rápida
 
-### 🎯 Concepto Principal
-> "Enfréntate a mazmorras dinámicas donde cada decisión cuenta. Planifica tus movimientos, supera enemigos adaptativos y desbloquea nodos en un árbol de progresión que redefine el significado de 'difícil'."
+| Aspecto | Descripción |
+|---------|-------------|
+| **Género** | RPG Táctico por Turnos |
+| **Plataforma** | Windows, Linux, Mac |
+| **Tecnología** | Java + LibGDX |
+| **Estado** | En desarrollo activo |
+
+## 📚 Documentación
+
+- 🎮 [Idea del Juego](Idea-del-Juego) - Concepto completo y mecánicas
+- 🛠️ [Configuración LibGDX](LibGDX-Setup) - Guía de instalación y desarrollo
+- 📋 [Estado del Proyecto](Estado-del-Proyecto) - Progreso y roadmap
+
+## 🚀 Comenzar
+
+```bash
+# Clonar el proyecto
+git clone https://github.com/Frankvhs/graph-project-game.git
+
+# Ejecutar el juego
+cd graph-project-game
+./gradlew.bat
