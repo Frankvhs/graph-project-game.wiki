@@ -24,6 +24,11 @@ Nodo Raíz (Nivel 1)
     └── Ciudad Perdida (Nivel 3)
 ```
 
+### 📈 Escalado por Profundidad
+- **Enemigos**: +2 niveles por nodo de profundidad  
+- **Recompensas**: +50% oro y experiencia
+- **Dificultad**: Ajustada progresivamente
+
 ## 🏹 Sistemas Principales
 
 ### 🗺️ Generación de Mazmorras
