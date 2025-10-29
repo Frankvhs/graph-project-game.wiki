@@ -12,6 +12,20 @@ cd graph-project-game
 ./gradlew.bat o ./gradlew desktop:run
 ```
 
+### 2. Posibles Errores
+
+### Error: "Unable to download toolchain"
+#### En gradle.properties:
+```bash
+org.gradle.java.installations.auto-download=false
+```
+
+### Error: Gradle Build Failed
+```bash
+./gradlew clean
+./gradlew --refresh-dependencies
+```
+
 ## 📁Estructura
 ```text
 graph-project-game/
@@ -19,18 +33,6 @@ graph-project-game/
 ├── lwjgl3/        # Módulo escritorio  
 ├── assets/        # Recursos
 └── build.gradle   # Configuración
-```
-
-## Error: "Unable to download toolchain"
-### En gradle.properties:
-```bash
-org.gradle.java.installations.auto-download=false
-```
-
-## Error: Gradle Build Failed
-```bash
-./gradlew clean
-./gradlew --refresh-dependencies
 ```
 
 ### Flujo de inicialización del proyecto
